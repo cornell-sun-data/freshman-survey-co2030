@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="styles/site.css">
+  <title>Home | Class of 2030 in Numbers</title>
+  <link rel="icon" type="image/png" href="images/logo-short.png">
+</head>
+
+<body>
+    <div class="site">
+
+    <header class="site-header">
+    <div class="header-inner">
+
+        <a href="https://www.cornellsun.com/" class="site-title">
+            <img src="images/image.png" class="responsive-img">
+        </a>
+    <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="finance.html">Finances</a>
+        <a href="demographics.html">Demographics</a>
+        <a href="campus-life.html">Campus Life</a>
+        <a href="methodology.html">Methodology</a>
+    </nav>
+    <span class="nav-arrow" aria-hidden="true">→</span>
+    </div>
+    </header>
+
+    <main>
+
+        <section class="explore" id="explore">
+
+            <h2 class="explore-title">
+                Methodology
+            </h2>
+
+            <a href="academics.html" class="section-link">
+
+                <div class="section-number">
+                    01
+                </div>
+
+                <div class="section-info">
+
+                    <h3>
+                        Responses
+                    </h3>
+
+                </div>
+
+                <div class="section-arrow">
+                    +
+                </div>
+
+            </a>
+
+                <button src="" class="section-link accordion">
+                <div class="section-number">
+                    02
+                </div>
+                <div class="section-info">
+
+                    <h3>
+                        Outreach
+                    </h3>
+
+                </div>
+
+                <div class="section-arrow">
+                    +
+                </div>
+            </button>
+            <div class="panel">
+                <p>tktkktktktktt</p>
+            </div>
+
+            
+
+
+            <button class="accordion">
+                <div class="section-number">
+                    02
+                </div>
+                <div class="section-info">
+
+                    <h3>
+                        Outreach
+                    </h3>
+
+                </div>
+
+                <div class="section-arrow">
+                    +
+                </div>
+            </button>
+            <div class="panel">
+                <p>tktkktktktktt</p>
+            </div>
+
+
+
+            <a href="campus-life.html" class="section-link">
+
+                <div class="section-number">
+                    03
+                </div>
+
+                <div class="section-info">
+
+                    <h3>
+                        Questions
+                    </h3>
+
+                </div>
+
+                <div class="section-arrow">
+                    +
+                </div>
+
+            </a>
+
+
+            <a href="demographics.html" class="section-link">
+
+                <div class="section-number">
+                    04
+                </div>
+
+                <div class="section-info">
+
+                    <h3>
+                        Team
+                    </h3>
+
+                </div>
+
+                <div class="section-arrow">
+                    +
+                </div>
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div>
+            The Cornell Daily Sun
+        </div>
+
+        <div>
+            Read the article
+        </div>
+
+    </footer>
+    </div>
+    <script>
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("active2");
+    var panel = this.nextElementSibling;
+    if (panel.style.maxHeight) {
+      panel.style.maxHeight = null;
+    } else {
+      panel.style.maxHeight = panel.scrollHeight + "px";
+    }
+  });
+}
+</script>
+
+</body>

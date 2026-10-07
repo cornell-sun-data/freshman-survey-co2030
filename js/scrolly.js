@@ -22,3 +22,4 @@ const observer = new IntersectionObserver(
 );
 
 steps.forEach(step => observer.observe(step));
+
