@@ -4,6 +4,26 @@
   gap: 5rem;
 }
 
+#chart {
+    width: 100%;
+    height: 100%;
+}
+
+.chart-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.chart-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+
 .chart-sticky {
   position: sticky;
   top: 10vh;
@@ -43,11 +63,6 @@ body {
     font-family: 'Times New Roman', Times, serif;
 }
 
-.site {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 32px;
-}
 
 .site-header {
     position: sticky;
@@ -132,15 +147,10 @@ body {
 
 .hero {
     min-height: 85vh;
-
-    max-width: 1200px;
-
+    width: 100%;
     margin: 0 auto;
-
     margin-top: -80px;
-
     padding: 120px 32px 100px;
-
     display: flex;
     align-items: center;
     background-image: linear-gradient(rgba(0, 0, 0, 0.779), rgba(0, 0, 0, 0.768)), url('../images/DSCF4646.JPG') !important;
@@ -151,10 +161,9 @@ body {
 
 .hero-content {
     max-width: 850px;
-    background-image: url('images/DSCF4646.JPG') !important;
-    background-repeat:no-repeat;
-    background-size: cover;
+    background: none;
 }
+
 
 .eyebrow,
 .section-label {
@@ -412,27 +421,6 @@ body {
     text-align: right;
 }
 
-.methodology {
-    max-width: 700px;
-
-    padding: 100px 32px;
-    
-    padding-top: 10px;
-}
-
-.methodology h2 {
-    margin: 0 0 25px;
-
-    font-size: clamp(40px, 5vw, 64px);
-    line-height: 1;
-    letter-spacing: -0.04em;
-}
-
-.methodology p {
-    color: #555;
-    font-size: 18px;
-    line-height: 1.6;
-}
 
 .text-link {
     display: inline-block;
@@ -535,9 +523,6 @@ body {
         font-size: 15px;
     }
 
-    .methodology {
-        padding: 100px 20px;
-    }
 
     .site-footer {
         padding: 30px 20px;
@@ -571,6 +556,40 @@ body {
     .nav-wrapper {
         min-width: 0;
         position: relative;
+    }
+
+    .scrolly {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        padding: 0;
+    }
+
+    .chart-sticky {
+        position: sticky;
+        top: 64px;
+        z-index: 10;
+        width: 100%;
+        height: 55vh;
+        min-height: 350px;
+    }
+
+    .chart-sticky iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        border: 0;
+    }
+
+    .story {
+        padding: 0 20px;
+    }
+
+    .step {
+        min-height: 65vh;
+        padding: 40px 0;
     }
 
 
